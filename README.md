@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Noto+Serif+SC&weight=700&size=28&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&repeat=true&width=600&lines=%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB+%E7%AE%97%E6%B3%95%E5%B7%A5%E7%A8%8B%E5%B8%88+%7C+%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89;%F0%9F%A4%96+%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%84%9F%E7%9F%A5%C2%B7%E5%86%B3%E7%AD%96%C2%B7%E6%89%A7%E8%A1%8C;%F0%9F%94%97+wangzihao-hub.github.io" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Noto+Serif+SC&weight=700&size=28&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&repeat=true&width=600&lines=%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB+%E7%AE%97%E6%B3%95%E5%B7%A5%E7%A8%8B%E5%B8%88+%7C+%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89;%F0%9F%A4%96+%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%84%9F%E7%9F%A5%C2%B7%E5%86%B3%E7%AD%96%C2%B7%E6%89%A7%E8%A1%8C;%F0%9F%94%97+Winston-Rowan.github.io" alt="Typing SVG" />
 
 </div>
 
@@ -8,7 +8,7 @@
 
 <h3 align="center">
   <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
-  你好，我是 <b>Zihao Wang</b>
+  你好，我是 <b>Winston</b>
 </h3>
 
 <p align="center">
