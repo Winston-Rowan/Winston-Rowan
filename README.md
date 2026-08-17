@@ -28,6 +28,7 @@
   <img src="https://img.shields.io/badge/SAM2-FF6B6B?style=for-the-badge&logoColor=white" />
   <img src="https://img.shields.io/badge/Qwen-615FFF?style=for-the-badge&logoColor=white" />
   <img src="https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />
+  <img src="https://img.shields.io/badge/RL-FFD700?style=for-the-badge&logoColor=white" />
 </p>
 
 <p align="center">
@@ -38,6 +39,7 @@
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/ROS2-22314E?style=for-the-badge&logo=ros&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nav2-22314E?style=for-the-badge&logoColor=white" />
 </p>
 
 ## 🔬 技术领域
@@ -47,6 +49,7 @@
 | 🧩 **图像分割** | `CNN` · `Transformer` · `自监督` | ⚡ **模型加速** | `蒸馏` · `剪枝` · `量化` |
 | 🎯 **目标检测** | `Anchor-Free` · `Transformer` · `端侧部署` | 🧠 **大模型** | `VLM` · `多模态` · `微调` · `部署` |
 | 🎨 **图像生成** | `GAN` · `扩散模型` · `图像翻译` | 🤖 **机器人** | `感知` · `决策` · `执行` · `ROS2` |
+| 🤖 **强化学习控制** | `PPO` · `SAC` · `模仿学习` · `Sim2Real` | 🗺️ **自主导航** | `Nav2` · `SLAM` · `路径规划` |
 
 ---
 
@@ -158,6 +161,33 @@
 - 视觉大模型指令微调 (LoRA/QLoRA)
 - 模型量化 (GPTQ/AWQ) 与推理加速
 - 云边端协同部署
+
+</td>
+</tr>
+</table>
+
+### 🧭 强化学习控制 · 自主导航
+
+<table width="100%">
+<tr>
+<td width="50%">
+
+### 🚀 机器人强化学习控制
+> PPO · SAC · 模仿学习 · Sim2Real
+
+- 仿真训练到真机迁移 (Sim2Real)
+- 机械臂与移动机器人策略学习
+- 强化学习与传统控制混合决策
+
+</td>
+<td width="50%">
+
+### 🗺️ Nav2 自主导航
+> ROS2 Navigation2 · SLAM · 路径规划
+
+- Nav2 导航栈搭建与参数调优
+- 全局 / 局部路径规划与动态避障
+- 多传感器融合定位与建图
 
 </td>
 </tr>
