@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Noto+Serif+SC&weight=700&size=28&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&repeat=true&width=600&lines=%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB+%E7%AE%97%E6%B3%95%E5%B7%A5%E7%A8%8B%E5%B8%88+%7C+%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89;%F0%9F%A4%96+%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%84%9F%E7%9F%A5%C2%B7%E5%86%B3%E7%AD%96%C2%B7%E6%89%A7%E8%A1%8C;%F0%9F%94%97+Winston-Rowan.github.io" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Noto+Serif+SC&weight=700&size=28&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&repeat=true&width=600&lines=%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB+%E7%AE%97%E6%B3%95%E5%B7%A5%E7%A8%8B%E5%B8%88+%7C+%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89;%F0%9F%A4%96+%E4%BB%8E%E5%83%8F%E7%B4%A0%E5%88%B0%E5%8A%A8%E4%BD%9C+%C2%B7+From+Pixels+to+Actions;%F0%9F%94%97+Winston-Rowan.github.io" alt="Typing SVG" />
 
 </div>
 
@@ -12,9 +12,9 @@
 </h3>
 
 <p align="center">
-  🎓 <b>东北大学</b> (985·211·双一流) 硕士<br>
-  🎯 计算机视觉 / 机器人感知·决策·执行 / 大模型<br>
-  📍 中国·深圳
+  🎓 <b>东北大学</b> (985·211·双一流) 硕士 · 📍 中国·深圳<br>
+  🔬 计算机视觉 / 机器人感知·决策·执行 / 大模型<br>
+  ✨ 专注 <b>视觉算法 → 端侧部署 → 机器人执行</b> 全链路落地，横跨医学影像、具身智能与大模型应用
 </p>
 
 ---
@@ -22,17 +22,22 @@
 ## 🧬 Tech Arsenal
 
 <p align="center">
+  <b>🧠 AI · 视觉</b>&nbsp;&nbsp;
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
+  <img src="https://img.shields.io/badge/SAM2-FF6B6B?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Qwen-615FFF?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />
+</p>
+
+<p align="center">
+  <b>🛠️ 工程 · 工具</b>&nbsp;&nbsp;
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/ROS2-22314E?style=for-the-badge&logo=ros&logoColor=white" />
-  <img src="https://img.shields.io/badge/Qwen-615FFF?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/SAM3-FF6B6B?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />
 </p>
 
 ## 🔬 技术领域
@@ -47,11 +52,13 @@
 
 ## 🚀 Featured Projects
 
+### 🤖 具身智能 · 机器人
+
 <table width="100%">
 <tr>
 <td width="33%">
 
-### 🤖 人形机器人操作
+### 🦾 人形机器人操作
 > ROS2 · 坐标对齐 · 抓取决策
 
 - 多模态感知融合与实时决策
@@ -61,7 +68,7 @@
 </td>
 <td width="33%">
 
-### 🦾 工业机械臂智能控制
+### 🦿 工业机械臂智能控制
 > 视觉伺服 · 轨迹规划 · ROS2
 
 - 6-DOF 机械臂运动学建模
@@ -71,26 +78,21 @@
 </td>
 <td width="33%">
 
-### 📹 智能监控系统
-> 行为识别 · 异常检测 · 边缘部署
+### 👁️ 眼动追踪系统
+> YOLO · pix2pix · 多模态交互
 
-- 多路视频实时分析
-- 人员行为轨迹追踪
-- 模型量化加速与端侧部署
+- 50+ 患者数据采集
+- 注视点回归模型
+- 多模态人机交互
 
 </td>
 </tr>
+</table>
+
+### 🏥 医学影像 AI
+
+<table width="100%">
 <tr>
-<td width="33%">
-
-### 🧠 大模型微调与部署
-> Qwen · SAM3 · 量化加速
-
-- 视觉大模型指令微调 (LoRA/QLoRA)
-- 模型量化 (GPTQ/AWQ) 与推理加速
-- 云边端协同部署
-
-</td>
 <td width="33%">
 
 ### 🔬 胃黏膜病理分割
@@ -111,8 +113,6 @@
 - 胰腺病灶精准定位
 
 </td>
-</tr>
-<tr>
 <td width="33%">
 
 ### 🩻 3D肺部CT血管分割
@@ -121,6 +121,23 @@
 - 末端血管分割优化
 - 三维血管树重建
 - 定量形态学分析
+
+</td>
+</tr>
+</table>
+
+### 👁️ 视觉与多模态
+
+<table width="100%">
+<tr>
+<td width="33%">
+
+### 📹 智能监控系统
+> 行为识别 · 异常检测 · 边缘部署
+
+- 多路视频实时分析
+- 人员行为轨迹追踪
+- 模型量化加速与端侧部署
 
 </td>
 <td width="33%">
@@ -135,12 +152,12 @@
 </td>
 <td width="33%">
 
-### 👁️ 眼动追踪系统
-> YOLO · pix2pix
+### 🧠 大模型微调与部署
+> Qwen · SAM2 · 量化加速
 
-- 50+ 患者数据采集
-- 注视点回归模型
-- 多模态人机交互
+- 视觉大模型指令微调 (LoRA/QLoRA)
+- 模型量化 (GPTQ/AWQ) 与推理加速
+- 云边端协同部署
 
 </td>
 </tr>
