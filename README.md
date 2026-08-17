@@ -13,7 +13,7 @@
 
 <p align="center">
   🎓 <b>东北大学</b> (985·211·双一流) 硕士 · 📍 中国·深圳<br>
-  🔬 计算机视觉 / 机器人感知·决策·执行 / 大模型<br>
+  🔬 机器人感知·决策·执行 / 计算机视觉 / 大模型<br>
   ✨ 专注 <b>视觉算法 → 端侧部署 → 机器人执行</b> 全链路落地，横跨医学影像、具身智能与大模型应用
 </p>
 
@@ -22,13 +22,19 @@
 ## 🧬 Tech Arsenal
 
 <p align="center">
+  <b>🤖 机器人</b>&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/ROS2-22314E?style=for-the-badge&logo=ros&logoColor=white" />
+  <img src="https://img.shields.io/badge/NavRL%2B%2B-00D2A0?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/RL-FFD700?style=for-the-badge&logoColor=white" />
+</p>
+
+<p align="center">
   <b>🧠 AI · 视觉</b>&nbsp;&nbsp;
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
   <img src="https://img.shields.io/badge/SAM2-FF6B6B?style=for-the-badge&logoColor=white" />
   <img src="https://img.shields.io/badge/Qwen-615FFF?style=for-the-badge&logoColor=white" />
   <img src="https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />
-  <img src="https://img.shields.io/badge/RL-FFD700?style=for-the-badge&logoColor=white" />
 </p>
 
 <p align="center">
@@ -38,18 +44,16 @@
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/ROS2-22314E?style=for-the-badge&logo=ros&logoColor=white" />
-  <img src="https://img.shields.io/badge/Nav2-22314E?style=for-the-badge&logoColor=white" />
 </p>
 
 ## 🔬 技术领域
 
 | 🧭 方向 | ⚡ 关键技术 | 🧭 方向 | ⚡ 关键技术 |
 | :---: | :---: | :---: | :---: |
+| 🤖 **机器人** | `感知` · `决策` · `执行` · `ROS2` | 🗺️ **导航强化学习** | `NavRL++` · `Sim2Real` · `SLAM` |
+| 🤖 **强化学习控制** | `PPO` · `SAC` · `模仿学习` | 🧠 **大模型** | `VLM` · `多模态` · `微调` · `部署` |
 | 🧩 **图像分割** | `CNN` · `Transformer` · `自监督` | ⚡ **模型加速** | `蒸馏` · `剪枝` · `量化` |
-| 🎯 **目标检测** | `Anchor-Free` · `Transformer` · `端侧部署` | 🧠 **大模型** | `VLM` · `多模态` · `微调` · `部署` |
-| 🎨 **图像生成** | `GAN` · `扩散模型` · `图像翻译` | 🤖 **机器人** | `感知` · `决策` · `执行` · `ROS2` |
-| 🤖 **强化学习控制** | `PPO` · `SAC` · `模仿学习` · `Sim2Real` | 🗺️ **自主导航** | `Nav2` · `SLAM` · `路径规划` |
+| 🎯 **目标检测** | `Anchor-Free` · `Transformer` · `端侧部署` | 🎨 **图像生成** | `GAN` · `扩散模型` · `图像翻译` |
 
 ---
 
@@ -87,6 +91,33 @@
 - 50+ 患者数据采集
 - 注视点回归模型
 - 多模态人机交互
+
+</td>
+</tr>
+</table>
+
+### 🧭 强化学习控制 · 机器人导航
+
+<table width="100%">
+<tr>
+<td width="50%">
+
+### 🚀 机器人强化学习控制
+> PPO · SAC · 模仿学习 · Sim2Real
+
+- 仿真训练到真机迁移 (Sim2Real)
+- 机械臂与移动机器人策略学习
+- 强化学习与传统控制混合决策
+
+</td>
+<td width="50%">
+
+### 🗺️ NavRL++ 强化学习导航
+> NavRL++ · Sim-to-Real · 端到端策略
+
+- 基于 NavRL++ 系统级框架的导航训练
+- RL 导航策略 Sim-to-Real 迁移优化
+- 视觉感知 + 决策执行端到端打通
 
 </td>
 </tr>
@@ -161,33 +192,6 @@
 - 视觉大模型指令微调 (LoRA/QLoRA)
 - 模型量化 (GPTQ/AWQ) 与推理加速
 - 云边端协同部署
-
-</td>
-</tr>
-</table>
-
-### 🧭 强化学习控制 · 自主导航
-
-<table width="100%">
-<tr>
-<td width="50%">
-
-### 🚀 机器人强化学习控制
-> PPO · SAC · 模仿学习 · Sim2Real
-
-- 仿真训练到真机迁移 (Sim2Real)
-- 机械臂与移动机器人策略学习
-- 强化学习与传统控制混合决策
-
-</td>
-<td width="50%">
-
-### 🗺️ Nav2 自主导航
-> ROS2 Navigation2 · SLAM · 路径规划
-
-- Nav2 导航栈搭建与参数调优
-- 全局 / 局部路径规划与动态避障
-- 多传感器融合定位与建图
 
 </td>
 </tr>
