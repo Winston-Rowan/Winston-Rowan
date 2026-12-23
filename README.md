@@ -4,7 +4,7 @@
   <img src="assets/banner.svg" alt="Winston · 从像素到动作 — From Pixels to Actions" width="100%">
 </a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Noto+Serif+SC&weight=700&size=24&duration=3200&pause=1200&color=00F5FF&center=true&vCenter=true&repeat=true&width=680&lines=%F0%9F%A4%96+%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%85%A8%E6%A0%88+%7C+%E6%84%9F%E7%9F%A5%C2%B7%E5%86%B3%E7%AD%96%C2%B7%E6%89%A7%E8%A1%8C;%F0%9F%8F%8E+%E4%BB%8E%E5%83%8F%E7%B4%A0%E5%88%B0%E5%8A%A8%E4%BD%9C+%C2%B7+From+Pixels+to+Actions;%F0%9F%94%97+Winston-Rowan.github.io" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Noto+Serif+SC&weight=700&size=24&duration=3200&pause=1200&color=211C16&center=true&vCenter=true&repeat=true&width=680&lines=%F0%9F%A4%96+%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%85%A8%E6%A0%88+%7C+%E6%84%9F%E7%9F%A5%C2%B7%E5%86%B3%E7%AD%96%C2%B7%E6%89%A7%E8%A1%8C;%F0%9F%8F%8E+%E4%BB%8E%E5%83%8F%E7%B4%A0%E5%88%B0%E5%8A%A8%E4%BD%9C+%C2%B7+From+Pixels+to+Actions;%F0%9F%94%97+Winston-Rowan.github.io" alt="Typing SVG" />
 
 </div>
 
@@ -418,9 +418,9 @@
 ## 📫 Contact
 
 <p align="center">
-  <a href="https://winston-rowan.github.io/Winston-Rowan/"><img src="https://img.shields.io/badge/🌐_个人主页-赛博岭南-00F5FF?style=for-the-badge&labelColor=0A0A14" /></a>
-  <a href="https://github.com/Winston-Rowan"><img src="https://img.shields.io/badge/GitHub-Winston--Rowan-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="mailto:ives.zh.wang@gmail.com"><img src="https://img.shields.io/badge/📧_Email-ives.zh.wang@gmail.com-FF2D95?style=for-the-badge&labelColor=0A0A14" /></a>
+  <a href="https://winston-rowan.github.io/Winston-Rowan/"><img src="https://img.shields.io/badge/🌐_个人主页-赛博岭南-C2410C?style=for-the-badge&labelColor=F3EEE1" /></a>
+  <a href="https://github.com/Winston-Rowan"><img src="https://img.shields.io/badge/GitHub-Winston--Rowan-211C16?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="mailto:ives.zh.wang@gmail.com"><img src="https://img.shields.io/badge/📧_Email-ives.zh.wang@gmail.com-211C16?style=for-the-badge&labelColor=F3EEE1" /></a>
 </p>
 
 ---

@@ -251,7 +251,7 @@
   .mm-foot { margin-top: 34px; display: flex; flex-direction: column; gap: 8px; font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.1em; color: var(--ink-2); }
   .mm-foot a { color: var(--ink); text-decoration: none; }
   .mm-foot a:hover { color: var(--accent); }
-  body.menu-open, body.lb-open { overflow: hidden; }
+  body.menu-open { overflow: hidden; }
 
   /* ---------- 03. Hero（封面） ---------- */
   .hero {
@@ -421,7 +421,12 @@
   }
   .about-card .card-stamp { position: absolute; top: 16px; right: 16px; transform: rotate(2deg); }
   .avatar-plate { padding: 9px; border: 1px solid var(--line); margin-bottom: 20px; width: 128px; }
-  .avatar-plate img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; filter: sepia(0.12) contrast(1.02); }
+  .avatar-mono {
+    display: grid; place-items: center; aspect-ratio: 1;
+    font-family: var(--font-serif); font-size: 3.2rem; line-height: 1;
+    color: var(--accent); background: var(--paper-lo);
+    border: 1px solid var(--line); user-select: none;
+  }
   .card-name { font-family: var(--font-serif); font-size: 1.55rem; letter-spacing: 0.04em; line-height: 1.2; }
   .card-role { margin: 6px 0 20px; font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.12em; color: var(--accent); }
   .facts { display: flex; flex-direction: column; }
@@ -519,56 +524,7 @@
   .p-list li { position: relative; padding-left: 15px; font-size: 0.86rem; line-height: 1.68; color: var(--ink-2); }
   .p-list li::before { content: ""; position: absolute; left: 0; top: 0.7em; width: 5px; height: 5px; background: var(--accent); }
 
-  /* ---------- 09. Gallery ---------- */
-  .gallery { display: flex; flex-direction: column; gap: 26px; }
-  .g-row { display: grid; gap: 26px; align-items: stretch; }
-  .g-row-1 { grid-template-columns: 1.5fr 1fr; }
-  .g-row-2 { grid-template-columns: 1fr 1fr 1fr; }
-
-  .shot {
-    position: relative; display: block; width: 100%; padding: 10px 10px 8px;
-    border: 1px solid var(--line); background: var(--paper-hi); cursor: zoom-in;
-    text-align: left; color: var(--ink);
-    box-shadow: 0 1px 2px rgba(33, 28, 22, 0.05), 0 14px 30px -16px rgba(33, 28, 22, 0.28);
-    transition: transform 0.45s var(--ease-out), box-shadow 0.45s, border-color 0.3s;
-  }
-  .shot img {
-    display: block; width: 100%; height: 100%; object-fit: cover; border: 1px solid var(--line);
-    transition: filter 0.45s, transform 0.8s var(--ease-out);
-    aspect-ratio: var(--ar, 16/10);
-  }
-  .shot:hover { transform: rotate(0deg) translateY(-6px); border-color: var(--ink); box-shadow: 0 3px 4px rgba(33, 28, 22, 0.08), 0 26px 48px -22px rgba(33, 28, 22, 0.4); }
-  .shot:hover img { transform: scale(1.03); }
-  .shot-wide { --ar: 16/10; transform: rotate(-1.1deg); }
-  .shot-p1 { --ar: 4/5; transform: rotate(1deg); }
-  .shot-p2 { --ar: 4/5; transform: rotate(-0.8deg); }
-  .shot-beach { --ar: 4/5; transform: rotate(1.2deg); }
-  .shot-wide img { object-position: center 60%; }
-  .shot-p1 img { object-position: center 28%; }
-  .shot-p2 img { object-position: center 26%; }
-  .shot-beach img { object-position: center 32%; }
-
-  .shot-cap { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 9px 3px 1px; border-top: 1px solid var(--line); }
-  .shot-cap strong { font-family: var(--font-serif); font-weight: 400; font-size: 1rem; letter-spacing: 0.05em; }
-  .shot-cap small { font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.16em; color: var(--ink-3); }
-  .shot-zoom {
-    position: absolute; top: 18px; right: 18px; padding: 4px 8px; border: 1.5px solid var(--ink);
-    background: var(--paper-hi); font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.14em;
-    opacity: 0; transition: opacity 0.3s;
-  }
-  .shot:hover .shot-zoom, .shot:focus-visible .shot-zoom { opacity: 1; }
-
-  .quote-card {
-    position: relative; display: flex; flex-direction: column; justify-content: space-between;
-    padding: 26px; border: 1px solid var(--line-strong); background: var(--paper-lo);
-    transform: rotate(-0.6deg);
-  }
-  .quote-card:hover { transform: rotate(0deg); }
-  .q-mark { position: absolute; top: -6px; left: 10px; font-family: var(--font-serif); font-size: 6.5rem; line-height: 1; color: var(--accent); opacity: 0.85; }
-  .quote-card p { position: relative; margin-top: 30px; font-family: var(--font-kai); font-size: clamp(1.3rem, 1.9vw, 1.6rem); line-height: 1.7; letter-spacing: 0.05em; color: var(--ink); }
-  .q-foot { display: flex; justify-content: space-between; gap: 10px; margin-top: 18px; padding-top: 13px; border-top: 1px solid var(--line-strong); font-family: var(--font-mono); font-size: 8.5px; letter-spacing: 0.18em; color: var(--ink-2); }
-
-  /* ---------- 10. Contact & colophon ---------- */
+  /* ---------- 09. Contact & colophon ---------- */
   .contact { position: relative; overflow: hidden; background: var(--paper-lo); }
   .contact::before {
     content: "LET'S TALK"; position: absolute; left: 50%; bottom: 3%;
@@ -625,42 +581,6 @@
   }
   .toast.is-show { opacity: 1; transform: translate(-50%, 0); }
 
-  .lightbox {
-    position: fixed; inset: 0; z-index: 200;
-    display: grid; grid-template-columns: 72px minmax(0, 1fr) 72px;
-    align-items: center; justify-items: center;
-    opacity: 0; transition: opacity 0.25s ease;
-  }
-  .lightbox[hidden] { display: none; }
-  .lightbox.is-open { opacity: 1; }
-  .lb-backdrop { position: absolute; inset: 0; background: rgba(243, 238, 225, 0.94); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
-  .lb-btn {
-    position: relative; z-index: 2; display: grid; place-items: center;
-    width: 44px; height: 44px; border-radius: 50%;
-    border: 1.5px solid var(--ink); background: transparent; color: var(--ink);
-    cursor: pointer; transition: background 0.22s, color 0.22s;
-  }
-  .lb-btn svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
-  .lb-btn:hover { background: var(--ink); color: var(--paper-hi); }
-  .lb-close { position: absolute; top: 22px; right: 24px; }
-  .lb-prev { grid-column: 1; justify-self: center; }
-  .lb-next { grid-column: 3; justify-self: center; }
-  .lb-stage {
-    grid-column: 2; z-index: 1; max-width: 100%; max-height: calc(100vh - 48px);
-    display: flex; flex-direction: column; align-items: center; gap: 14px; margin: 0;
-  }
-  .lb-stage img {
-    display: block; width: auto; height: auto;
-    max-width: min(1000px, 100%); max-height: calc(100vh - 160px);
-    border: 1px solid var(--line-strong); padding: 12px; background: var(--paper-hi);
-    box-shadow: 0 30px 80px -30px rgba(33, 28, 22, 0.5);
-    object-fit: contain;
-  }
-  .lb-stage figcaption { display: flex; width: 100%; justify-content: space-between; align-items: flex-end; gap: 20px; color: var(--ink); }
-  .lb-stage figcaption strong { display: block; font-family: var(--font-serif); font-weight: 400; font-size: 1.05rem; letter-spacing: 0.06em; }
-  #lbSub { display: block; margin-top: 4px; font-family: var(--font-mono); font-size: 9.5px; letter-spacing: 0.2em; color: var(--ink-2); }
-  .lb-count { flex-shrink: 0; font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.18em; color: var(--accent); }
-
   /* ---------- 12. Reveal & motion ---------- */
   .js .reveal { opacity: 0; transform: translateY(22px); transition: opacity 0.75s var(--ease-out), transform 0.75s var(--ease-out); }
   .js .reveal.in-view { opacity: 1; transform: none; }
@@ -690,12 +610,6 @@
     .arsenal-groups { grid-template-columns: 1fr; gap: 20px; }
   }
 
-  @media (max-width: 860px) {
-    .g-row-1 { grid-template-columns: 1fr; }
-    .g-row-2 { grid-template-columns: 1fr 1fr; }
-    .quote-card { grid-column: 1 / -1; min-height: 200px; }
-  }
-
   @media (max-width: 680px) {
     .hero { padding: 96px 0 88px; }
     .hero-masthead { flex-wrap: wrap; gap: 6px 16px; }
@@ -715,16 +629,9 @@
     .stat { flex-direction: column; gap: 8px; align-items: flex-start; }
     .stat b { font-size: 2.3rem; }
     .contact-title { font-size: clamp(1.9rem, 9vw, 2.5rem); }
-    .lb-stage figcaption { flex-direction: column; align-items: flex-start; gap: 8px; }
-    .lightbox { grid-template-columns: 44px minmax(0, 1fr) 44px; }
-    .lb-btn { width: 38px; height: 38px; }
-    .lb-stage img { max-height: calc(100vh - 190px); padding: 8px; }
-    .lb-close { top: 16px; right: 16px; }
   }
 
   @media (max-width: 560px) {
-    .g-row-2 { grid-template-columns: 1fr; }
-    .g-row-2 .quote-card { grid-column: auto; min-height: 0; }
     .nav-cta { display: none; }
     .foot-in { flex-direction: column; align-items: flex-start; gap: 10px; }
     .contact-actions .btn { flex: 1 1 auto; }
@@ -751,8 +658,7 @@
       <a href="#about"><i>01</i>关于</a>
       <a href="#expertise"><i>02</i>专长</a>
       <a href="#projects"><i>03</i>项目</a>
-      <a href="#gallery"><i>04</i>影像</a>
-      <a href="#contact"><i>05</i>联系</a>
+      <a href="#contact"><i>04</i>联系</a>
     </nav>
 
     <div class="nav-right">
@@ -770,8 +676,7 @@
     <a href="#about"><i>01</i>关于</a>
     <a href="#expertise"><i>02</i>专长</a>
     <a href="#projects"><i>03</i>项目</a>
-    <a href="#gallery"><i>04</i>影像</a>
-    <a href="#contact"><i>05</i>联系</a>
+    <a href="#contact"><i>04</i>联系</a>
   </nav>
   <div class="mm-foot">
     <a href="mailto:ives.zh.wang@gmail.com">ives.zh.wang@gmail.com</a>
@@ -908,7 +813,7 @@
 
         <aside class="about-card reveal">
           <span class="stamp card-stamp">档案 · FILE</span>
-          <div class="avatar-plate"><img src="assets/avatar.webp" alt="Winston 头像" width="560" height="560" loading="lazy" decoding="async"></div>
+          <div class="avatar-plate avatar-mono" aria-hidden="true">W</div>
           <div class="card-name">Winston</div>
           <div class="card-role">算法工程师 · 机器人全栈 / 计算机视觉</div>
           <dl class="facts">
@@ -1347,68 +1252,11 @@
     </div>
   </section>
 
-  <!-- ==================== 04 GALLERY ==================== -->
-  <section class="section gallery-section" id="gallery">
-    <div class="container">
-      <header class="sec-head reveal">
-        <div class="rule-double" aria-hidden="true"></div>
-        <div class="sec-top">
-          <span class="sec-label"><b>04</b> / GALLERY</span>
-          <span class="sec-en">影像</span>
-        </div>
-        <div class="sec-intro">
-          <h2 class="sec-title">镜头里的<br><em>赛博岭南</em>。</h2>
-          <p class="sec-lead">把夜色调成霓虹，把生活拍成底片。点击照片可放大查看。</p>
-        </div>
-      </header>
-
-      <div class="gallery reveal">
-        <div class="g-row g-row-1">
-          <button class="shot shot-wide" type="button"
-                  data-full="assets/hero.webp" data-title="珠江夜色 · 广州塔" data-sub="CANTON TOWER · GUANGZHOU"
-                  data-alt="夜晚珠江边的广州塔与城市灯光">
-            <img src="assets/hero-1200.webp" alt="夜晚珠江边的广州塔与城市灯光" width="1200" height="900" loading="lazy" decoding="async">
-            <span class="shot-cap"><strong>珠江夜色 · 广州塔</strong><small>CANTON TOWER · GUANGZHOU</small></span>
-            <span class="shot-zoom" aria-hidden="true">查看 ↗</span>
-          </button>
-          <button class="shot shot-p1" type="button"
-                  data-full="assets/tower-1.webp" data-title="与塔同框 · 一" data-sub="DUSK AT CANTON TOWER"
-                  data-alt="傍晚与广州塔合影">
-            <img src="assets/tower-1.webp" alt="傍晚与广州塔合影" width="1200" height="1600" loading="lazy" decoding="async">
-            <span class="shot-cap"><strong>与塔同框 · 一</strong><small>DUSK AT CANTON TOWER</small></span>
-            <span class="shot-zoom" aria-hidden="true">查看 ↗</span>
-          </button>
-        </div>
-        <div class="g-row g-row-2">
-          <button class="shot shot-p2" type="button"
-                  data-full="assets/tower-2.webp" data-title="与塔同框 · 二" data-sub="NEON REFLECTIONS"
-                  data-alt="傍晚与彩虹灯光下的广州塔合影">
-            <img src="assets/tower-2.webp" alt="傍晚与彩虹灯光下的广州塔合影" width="1200" height="1600" loading="lazy" decoding="async">
-            <span class="shot-cap"><strong>与塔同框 · 二</strong><small>NEON REFLECTIONS</small></span>
-            <span class="shot-zoom" aria-hidden="true">查看 ↗</span>
-          </button>
-          <button class="shot shot-beach" type="button"
-                  data-full="assets/beach.webp" data-title="海边的夏天" data-sub="SEASIDE · SUMMER"
-                  data-alt="夏日海边沙滩照片">
-            <img src="assets/beach.webp" alt="夏日海边沙滩照片" width="1200" height="1600" loading="lazy" decoding="async">
-            <span class="shot-cap"><strong>海边的夏天</strong><small>SEASIDE · SUMMER</small></span>
-            <span class="shot-zoom" aria-hidden="true">查看 ↗</span>
-          </button>
-          <div class="quote-card">
-            <span class="q-mark" aria-hidden="true">「</span>
-            <p>把夜色调成霓虹，<br>把生活拍成底片。</p>
-            <div class="q-foot"><span>SHOT ON THE ROAD</span><span>2026 · SUMMER</span></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== 05 CONTACT ==================== -->
+  <!-- ==================== 04 CONTACT ==================== -->
   <section class="section contact" id="contact">
     <div class="container contact-inner reveal">
       <div class="sec-top">
-        <span class="sec-label"><b>05</b> / CONTACT</span>
+        <span class="sec-label"><b>04</b> / CONTACT</span>
         <span class="sec-en">联系</span>
       </div>
       <p class="contact-en">LET'S BUILD SOMETHING THAT MOVES</p>
@@ -1435,30 +1283,6 @@
     <a class="foot-top" href="#top">回到卷首 <span aria-hidden="true">↑</span></a>
   </div>
 </footer>
-
-<!-- ==================== LIGHTBOX ==================== -->
-<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="照片预览">
-  <div class="lb-backdrop" aria-hidden="true"></div>
-  <button class="lb-btn lb-close" type="button" aria-label="关闭">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
-  </button>
-  <button class="lb-btn lb-prev" type="button" aria-label="上一张">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
-  </button>
-  <figure class="lb-stage">
-    <img id="lbImg" src="assets/hero-1200.webp" alt="">
-    <figcaption>
-      <div>
-        <strong id="lbTitle"></strong>
-        <span id="lbSub"></span>
-      </div>
-      <span class="lb-count" id="lbCount"></span>
-    </figcaption>
-  </figure>
-  <button class="lb-btn lb-next" type="button" aria-label="下一张">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
-  </button>
-</div>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
@@ -1713,76 +1537,6 @@
     });
   }
 
-  /* ---------- Gallery lightbox ---------- */
-  var lb = $('#lightbox');
-  if (lb) {
-    var shots = $$('.shot');
-    var lbImg = $('#lbImg');
-    var lbTitle = $('#lbTitle');
-    var lbSub = $('#lbSub');
-    var lbCount = $('#lbCount');
-    var slides = shots.map(function (btn) {
-      return {
-        full: btn.getAttribute('data-full'),
-        title: btn.getAttribute('data-title') || '',
-        sub: btn.getAttribute('data-sub') || '',
-        alt: btn.getAttribute('data-alt') || btn.getAttribute('data-title') || ''
-      };
-    });
-    var current = 0;
-    var lastFocus = null;
-
-    function renderSlide(i) {
-      if (!slides.length) return;
-      current = ((i % slides.length) + slides.length) % slides.length;
-      var s = slides[current];
-      lbImg.src = s.full;
-      lbImg.alt = s.alt;
-      lbTitle.textContent = s.title;
-      lbSub.textContent = s.sub;
-      lbCount.textContent = ('0' + (current + 1)).slice(-2) + ' / ' + ('0' + slides.length).slice(-2);
-    }
-
-    function openLb(i) {
-      lastFocus = document.activeElement;
-      renderSlide(i);
-      lb.hidden = false;
-      requestAnimationFrame(function () { lb.classList.add('is-open'); });
-      document.body.classList.add('lb-open');
-      var closeBtn = $('.lb-close', lb);
-      if (closeBtn) closeBtn.focus();
-    }
-
-    function closeLb() {
-      lb.classList.remove('is-open');
-      document.body.classList.remove('lb-open');
-      setTimeout(function () { lb.hidden = true; }, 220);
-      if (lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus();
-    }
-
-    shots.forEach(function (btn, i) { btn.addEventListener('click', function () { openLb(i); }); });
-
-    $('.lb-close', lb).addEventListener('click', closeLb);
-    $('.lb-backdrop', lb).addEventListener('click', closeLb);
-    $('.lb-prev', lb).addEventListener('click', function () { renderSlide(current - 1); });
-    $('.lb-next', lb).addEventListener('click', function () { renderSlide(current + 1); });
-
-    document.addEventListener('keydown', function (e) {
-      if (lb.hidden) return;
-      if (e.key === 'Escape') { e.preventDefault(); closeLb(); }
-      else if (e.key === 'ArrowLeft') { renderSlide(current - 1); }
-      else if (e.key === 'ArrowRight') { renderSlide(current + 1); }
-    });
-
-    var touchX = null;
-    lb.addEventListener('touchstart', function (e) { touchX = e.touches[0].clientX; }, { passive: true });
-    lb.addEventListener('touchend', function (e) {
-      if (touchX === null) return;
-      var dx = e.changedTouches[0].clientX - touchX;
-      if (Math.abs(dx) > 48) renderSlide(current + (dx < 0 ? 1 : -1));
-      touchX = null;
-    }, { passive: true });
-  }
 })();
 </script>
 </body>
