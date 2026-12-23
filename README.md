@@ -1,4 +1,4 @@
-[![Winston · 从像素到动作 — From Pixels to Actions](assets/banner.svg)](https://winston-rowan.github.io/Winston-Rowan/)
+<img src="assets/banner.svg" alt="Winston · 从像素到动作 — From Pixels to Actions">
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Noto+Serif+SC&weight=700&size=24&duration=3200&pause=1200&color=C2410C&center=true&vCenter=true&repeat=true&width=680&lines=%F0%9F%A4%96+%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%85%A8%E6%A0%88+%7C+%E6%84%9F%E7%9F%A5%C2%B7%E5%86%B3%E7%AD%96%C2%B7%E6%89%A7%E8%A1%8C;%F0%9F%8F%8E+%E4%BB%8E%E5%83%8F%E7%B4%A0%E5%88%B0%E5%8A%A8%E4%BD%9C+%C2%B7+From+Pixels+to+Actions;%F0%9F%94%97+Winston-Rowan.github.io)
 
