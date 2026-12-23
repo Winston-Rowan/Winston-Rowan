@@ -12,7 +12,7 @@
 >
 > ✨ 从算法研究到端侧部署、从仿真训练到真机落地
 >
-> 🌐 个人主页：[winston-rowan.github.io/Winston-Rowan](https://winston-rowan.github.io/Winston-Rowan/)
+> 🌐 [个人主页](https://winston-rowan.github.io/Winston-Rowan/)
 
 **27 个项目 · 8 个技术领域 · 2 个机器人平台**
 
@@ -132,7 +132,7 @@
 [![📧 Email](https://img.shields.io/badge/📧_Email-ives.zh.wang@gmail.com-211C16?style=for-the-badge&labelColor=F3EEE1)](mailto:ives.zh.wang@gmail.com)
 
 - 📧 邮箱：[ives.zh.wang@gmail.com](mailto:ives.zh.wang@gmail.com)
-- 🌐 主页：[winston-rowan.github.io/Winston-Rowan](https://winston-rowan.github.io/Winston-Rowan/)
+- 🌐 [个人主页](https://winston-rowan.github.io/Winston-Rowan/)
 
 ---
 
