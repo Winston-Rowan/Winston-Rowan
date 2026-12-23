@@ -18,7 +18,6 @@
 <meta name="twitter:description" content="机器人感知·决策·执行全栈 · 计算机视觉 · 具身智能">
 <meta name="twitter:image" content="https://winston-rowan.github.io/Winston-Rowan/assets/og-cover.jpg">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-<link rel="preload" as="image" href="assets/hero-1200.webp" type="image/webp">
 <script>document.documentElement.classList.add('js');</script>
 <style>
   /* ============================================================
@@ -146,22 +145,6 @@
   }
 
   /* ---------- 04. Plate（印刷照片） & stamps ---------- */
-  .plate {
-    background: var(--paper-hi);
-    border: 1px solid var(--line);
-    padding: 10px;
-    box-shadow:
-      0 1px 2px rgba(33, 28, 22, 0.06),
-      0 10px 22px -10px rgba(33, 28, 22, 0.22),
-      0 30px 60px -28px rgba(33, 28, 22, 0.3);
-  }
-  .plate img { display: block; width: 100%; height: 100%; object-fit: cover; border: 1px solid var(--line); }
-  .plate figcaption, .plate .plate-cap {
-    display: flex; align-items: baseline; justify-content: space-between; gap: 12px;
-    padding: 9px 3px 2px; border-top: 1px solid var(--line);
-    font-family: var(--font-mono); font-size: 9.5px; letter-spacing: 0.14em; color: var(--ink-3);
-  }
-
   .stamp {
     display: inline-flex; align-items: center;
     padding: 4px 9px; border: 1.5px solid var(--accent); border-radius: 2px;
@@ -281,8 +264,17 @@
 
   .hero-grid {
     position: relative; z-index: 1;
-    display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(300px, 0.95fr);
-    align-items: center; gap: clamp(28px, 4.5vw, 64px);
+    display: grid; grid-template-columns: minmax(0, 1fr);
+    align-items: center;
+  }
+
+  /* 封面字母水印（纯排版装饰，无照片） */
+  .hero-monogram {
+    position: absolute; right: -4%; top: 50%; z-index: 0;
+    transform: translateY(-52%);
+    font-family: var(--font-serif); font-size: clamp(15rem, 40vw, 36rem); line-height: 1;
+    color: transparent; -webkit-text-stroke: 1.5px rgba(33, 28, 22, 0.13);
+    user-select: none; pointer-events: none;
   }
 
   .hero-title {
@@ -338,15 +330,6 @@
   .hero-meta li:first-child { padding-left: 0; border-left: 0; }
   .hero-meta span { display: block; margin-bottom: 5px; font-family: var(--font-mono); font-size: 9.5px; letter-spacing: 0.22em; color: var(--ink-3); }
   .hero-meta b { font-weight: 400; font-size: 0.88rem; color: var(--ink); letter-spacing: 0.03em; }
-
-  /* 封面照片印刷板 */
-  .hero-plate {
-    position: relative; justify-self: end; width: min(460px, 100%);
-    transform: rotate(-1.6deg) translate3d(calc(var(--px) * 10px), calc(var(--py) * 7px), 0);
-    will-change: transform;
-  }
-  .hero-plate img { aspect-ratio: 4 / 3; object-position: center 55%; }
-  .hero-plate .plate-cap span:first-child { color: var(--accent); }
 
   .hero-side {
     position: absolute; left: clamp(10px, 2.2vw, 28px); top: 50%; z-index: 2;
@@ -604,8 +587,6 @@
     .sec-lead { justify-self: start; }
     .about-grid { grid-template-columns: 1fr; }
     .about-card { max-width: 520px; }
-    .hero-grid { grid-template-columns: 1fr; }
-    .hero-plate { justify-self: start; width: min(440px, 92%); margin-top: 8px; }
     .hero-side { display: none; }
     .arsenal-groups { grid-template-columns: 1fr; gap: 20px; }
   }
@@ -689,6 +670,8 @@
   <section class="hero" id="top">
     <div class="hero-side" aria-hidden="true">从像素到动作 · 深圳印制 · VOL.2026</div>
 
+    <div class="hero-monogram" aria-hidden="true">W</div>
+
     <div class="container" style="position: relative; z-index: 2;">
       <div class="hero-masthead">
         <span>VOL.<b>2026</b> · 深圳印制</span>
@@ -714,13 +697,6 @@
             <li><span>FOCUS</span><b>感知 / 决策 / 执行</b></li>
           </ul>
         </div>
-
-        <figure class="plate hero-plate">
-          <img src="assets/hero-1200.webp" alt="夜晚珠江边的广州塔与城市灯光" width="1200" height="900" fetchpriority="high" decoding="async">
-          <figcaption class="plate-cap">
-            <span>图 01</span><span>珠江夜色 · 广州塔</span><span>2026.06</span>
-          </figcaption>
-        </figure>
       </div>
     </div>
 
@@ -933,7 +909,7 @@
         </div>
         <div class="sec-intro">
           <h2 class="sec-title">机器人全栈，<br>每一步都<em>落地</em>。</h2>
-          <p class="sec-lead">16 个机器人核心项目，加上视觉、医学影像与大模型方向的 11 个项目，按方向浏览。</p>
+          <p class="sec-lead">21 个机器人全栈项目，加上视觉与医学方向的 6 个项目，按方向浏览。</p>
         </div>
       </header>
 
@@ -1450,32 +1426,6 @@
         el.addEventListener('pointerleave', function () { el.style.transform = ''; });
       });
     }
-  }
-
-  var hero = $('#top');
-  if (hero && canHover && !prefersReduced) {
-    var hTx = 0, hTy = 0, hPx = 0, hPy = 0, hRaf = null;
-    function heroLoop() {
-      hPx += (hTx - hPx) * 0.08;
-      hPy += (hTy - hPy) * 0.08;
-      hero.style.setProperty('--px', hPx.toFixed(3));
-      hero.style.setProperty('--py', hPy.toFixed(3));
-      if (Math.abs(hTx - hPx) > 0.002 || Math.abs(hTy - hPy) > 0.002) {
-        hRaf = requestAnimationFrame(heroLoop);
-      } else {
-        hRaf = null;
-      }
-    }
-    function heroKick() {
-      if (!hRaf) hRaf = requestAnimationFrame(heroLoop);
-    }
-    hero.addEventListener('pointermove', function (e) {
-      var r = hero.getBoundingClientRect();
-      hTx = (e.clientX - r.left) / r.width - 0.5;
-      hTy = (e.clientY - r.top) / r.height - 0.5;
-      heroKick();
-    });
-    hero.addEventListener('pointerleave', function () { hTx = 0; hTy = 0; heroKick(); });
   }
 
   /* ---------- Shenzhen clock ---------- */
